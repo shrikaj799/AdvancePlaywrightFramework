@@ -24,11 +24,11 @@ test.describe('TTACart - Login', () => {
         });
 
         await test.step('Verify login form is no longer shown', async () => {
-         log.info('Asserting login form is hidden after login');
+            log.info('Asserting login form is hidden after login');
             await expect(page.locator('[data-test="login-button"]')).toBeHidden();
         });
 
-
+        //here login should be diff & verify should be diff hence added test.step
 
     });
 
