@@ -1,5 +1,6 @@
 import { defineConfig, devices } from '@playwright/test';
 import dotenv from 'dotenv';
+import path from 'path';
 
 dotenv.config();
 
@@ -28,7 +29,7 @@ function resolveBaseURL(): string {
 
 
 export default defineConfig({
-  testDir: './src/tests',
+  testDir: './tests',
 
   timeout: 60_000,
 
@@ -48,16 +49,19 @@ export default defineConfig({
 
   use: {
     baseURL: resolveBaseURL(),
-    screenshot: 'only-on-failure',
+    screenshot: 'on',
     video: 'on',
     trace: 'on'
   },
+
+  webServer: undefined,
 
   projects: [
     {
       name: 'chromium',
       use: {
-        ...devices['Desktop Chrome']
+        ...devices['Desktop Chrome'],
+        headless: false,
       }
     }
   ]

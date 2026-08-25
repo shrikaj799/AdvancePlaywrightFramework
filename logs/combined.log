@@ -1,0 +1,37 @@
+2026-08-16 21:00:17 [info] [login.spec] Opening the TTACart login page
+2026-08-16 21:00:17 [info] [LoginPage] Open login pgae
+2026-08-16 21:02:34 [info] [login.spec] Opening the TTACart login page
+2026-08-16 21:02:34 [info] [LoginPage] Open login pgae
+2026-08-16 21:07:32 [info] [login.spec] Opening the TTACart login page
+2026-08-16 21:07:32 [info] [LoginPage] Open login pgae
+2026-08-16 21:09:12 [info] [login.spec] Opening the TTACart login page
+2026-08-16 21:09:12 [info] [LoginPage] Open login pgae
+2026-08-16 21:09:13 [info] [login.spec] Logging in as standard_user
+2026-08-16 21:09:13 [info] [LoginPage] loginAs standard_user
+2026-08-16 21:09:14 [info] [login.spec] Asserting login form is hidden after login
+2026-08-16 21:10:49 [info] [login.spec] Opening the TTACart login page
+2026-08-16 21:10:49 [info] [LoginPage] Open login pgae
+2026-08-16 21:10:50 [info] [login.spec] Logging in as standard_user
+2026-08-16 21:10:50 [info] [LoginPage] loginAs standard_user
+2026-08-16 21:10:51 [info] [login.spec] Asserting login form is hidden after login
+2026-08-18 09:03:11 [info] [login.spec] Opening the TTACart login page
+2026-08-18 09:03:11 [info] [LoginPage] Open login pgae
+2026-08-18 09:03:12 [info] [login.spec] Logging in as standard_user
+2026-08-18 09:03:12 [info] [LoginPage] loginAs standard_user
+2026-08-18 09:03:12 [info] [login.spec] Asserting login form is hidden after login
+2026-08-18 09:27:27 [info] [login.spec] Opening the TTACart login page
+2026-08-18 09:27:27 [info] [LoginPage] Open login pgae
+2026-08-18 09:27:28 [info] [login.spec] Logging in as standard_user
+2026-08-18 09:27:28 [info] [LoginPage] loginAs standard_user
+2026-08-18 09:27:29 [info] [login.spec] Asserting login form is hidden after login
+2026-08-18 09:36:24 [info] [login.spec] Opening the TTACart login page
+2026-08-18 09:36:24 [info] [LoginPage] Open login pgae
+2026-08-18 09:36:24 [info] [login.spec] Logging in as standard_user
+2026-08-18 09:36:24 [info] [LoginPage] loginAs standard_user
+2026-08-18 09:36:25 [info] [login.spec] Asserting login form is hidden after login
+2026-08-18 19:08:40 [info] [login.spec] Opening the TTACart login page
+2026-08-18 19:08:40 [info] [LoginPage] Open login pgae
+2026-08-18 19:08:42 [info] [login.spec] Opening the TTACart login page
+2026-08-18 19:08:42 [info] [LoginPage] Open login pgae
+2026-08-18 19:08:44 [info] [login.spec] Opening the TTACart login page
+2026-08-18 19:08:44 [info] [LoginPage] Open login pgae

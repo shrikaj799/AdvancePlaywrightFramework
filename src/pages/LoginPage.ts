@@ -1,25 +1,47 @@
-import { Page, Locator } from '@playwright/test';
+import { Locator, Page } from '@playwright/test';
+import { BasePage } from './BasePage';
 
-export class LoginPage {
-  readonly page: Page;
-  readonly usernameInput: Locator;
-  readonly passwordInput: Locator;
-  readonly loginButton: Locator;
+/**
+ * TTACart login screen.
+ *
+ *   const login = new LoginPage(page);
+ *   await login.open();
+ *   await login.loginAs('standard_user', 'tta_secret');
+ */
 
-  constructor(page: Page) {
-    this.page = page;
-    this.usernameInput = page.locator('#user-name');
-    this.passwordInput = page.locator('#password');
-    this.loginButton = page.locator('#login-button');
-  }
 
-  async goto() {
-    await this.page.goto('/');
-  }
 
-  async login(username: string, password: string) {
-    await this.usernameInput.fill(username);
-    await this.passwordInput.fill(password);
-    await this.loginButton.click();
-  }
+export class LoginPage extends BasePage {
+
+    static readonly PATH = '/playwright/ttacart/index.html';
+
+    private readonly usernameInput: Locator;
+    private readonly passwordInput: Locator;
+    private readonly loginButton: Locator;
+    private readonly errorBox: Locator;
+    private readonly loginCredentialsHint: Locator;
+
+    constructor(page: Page) {
+        super(page, 'LoginPage');
+        this.usernameInput = page.locator('[data-test="username"]');
+        this.passwordInput = page.locator('[data-test="password"]');
+        this.loginButton = page.locator('[data-test="login-button"]');
+        this.errorBox = page.locator('[data-test="error"]');
+        this.loginCredentialsHint = page.locator('[data-test="login-credentials"]');
+    }
+
+    async open(): Promise<void> {
+        this.log.info("Open login pgae");
+        await this.goto(LoginPage.PATH);
+    }
+
+    async loginAs(username: string, password: string): Promise<void> {
+        this.log.info(`loginAs ${username}`);
+        await this.el.fill(this.usernameInput, username);
+        await this.el.fill(this.passwordInput, password);
+        await this.el.click(this.loginButton);
+    }
+
+
+
 }
